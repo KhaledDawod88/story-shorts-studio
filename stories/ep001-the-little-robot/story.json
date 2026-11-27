@@ -1,0 +1,15 @@
+{
+  "title": "The Little Robot Who Shared Its Light",
+  "lang": "en", "caption_lang": "en", "dir": "ltr",
+  "voice": "en-US-GuyNeural", "rate": "-8%", "music": "auto",
+  "scenes": [
+    {"mood": "night", "motion": "push", "particles": "dust",
+     "text": "In a quiet village, a little robot had a lamp on its head that never went out."},
+    {"mood": "storm", "motion": "pan_right", "particles": "dust",
+     "text": "One stormy evening, the village lamps all failed, and the paths went dark."},
+    {"mood": "night", "motion": "push", "particles": "embers",
+     "text": "The little robot walked every path, sharing its light until each door glowed again."},
+    {"mood": "dawn", "motion": "pull", "particles": "dust",
+     "text": "By morning its own lamp was dim, but the whole village shone. Kindness spends light, and somehow makes more."}
+  ]
+}
