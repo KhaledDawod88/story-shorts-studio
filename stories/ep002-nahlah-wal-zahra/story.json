@@ -1,0 +1,15 @@
+{
+  "title": "النحلة الصبورة",
+  "lang": "ar", "caption_lang": "ar", "dir": "rtl",
+  "voice": "ar-EG-HodaNeural", "rate": "-8%", "music": "auto",
+  "scenes": [
+    {"mood": "day", "motion": "push", "particles": "dust",
+     "text": "كانت نحلة صغيرة تحلم أن تصنع أحلى عسل في الحقل."},
+    {"mood": "storm", "motion": "pan_right", "particles": "dust",
+     "text": "جاءت عاصفة فأغلقت الزهور أبوابها، وحزنت النحلة."},
+    {"mood": "day", "motion": "push", "particles": "embers",
+     "text": "لكنها صبرت وانتظرت، وعادت كل يوم تطرق باب زهرة جديدة."},
+    {"mood": "meadow", "motion": "pull", "particles": "dust",
+     "text": "وحين فتحت الزهور من جديد، صنعت النحلة أحلى عسل. من صبر ظفر."}
+  ]
+}
